@@ -4017,7 +4017,21 @@ class MainActivity : AppCompatActivity() {
         val view = layoutInflater.inflate(R.layout.screen_help, c, false)
         view.findViewById<View>(R.id.rowDiagnostics).setOnClickListener { navigate(Screen.DIAGNOSTICS) }
         view.findViewById<View>(R.id.rowLegal).setOnClickListener { showLegalDocPicker() }
+        view.findViewById<View>(R.id.rowWebsite).setOnClickListener {
+            openExternalUrl("https://photon-share.vercel.app/")
+        }
+        view.findViewById<View>(R.id.rowGithub).setOnClickListener {
+            openExternalUrl("https://github.com/ShashankKalwa/PhotonShare")
+        }
         c.addView(view)
+    }
+
+    private fun openExternalUrl(url: String) {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+        } catch (_: Throwable) {
+            Toast.makeText(this, "No browser found to open $url", Toast.LENGTH_SHORT).show()
+        }
     }
 
     private fun showLegalDocPicker() {

@@ -123,6 +123,7 @@
         android:id="@+id/rowLegal"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
         android:background="@drawable/bg_info_row"
         android:clickable="true"
         android:focusable="true"
@@ -144,6 +145,65 @@
             android:paddingTop="2dp"
             android:text="Privacy Policy, Terms, Grievance, Security &amp; Open-Source Notices (offline)"
             android:textColor="@color/ps_text_muted"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowWebsite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_info_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Website (Web PWA)"
+            android:textColor="@color/ps_text_primary"
+            android:textSize="14.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingTop="2dp"
+            android:text="photon-share.vercel.app"
+            android:textColor="@color/ps_primary_soft"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowGithub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_info_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Source code on GitHub"
+            android:textColor="@color/ps_text_primary"
+            android:textSize="14.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingTop="2dp"
+            android:text="github.com/ShashankKalwa/PhotonShare"
+            android:textColor="@color/ps_primary_soft"
             android:textSize="12.5sp" />
     </LinearLayout>
 </LinearLayout>
