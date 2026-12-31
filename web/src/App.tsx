@@ -273,7 +273,7 @@ export function App() {
             <div className="row-icon"><Download size={18} color="var(--ps-cyan)" /></div>
             <div className="row-body">
               <div className="row-title">Get PhotonShare for Android</div>
-              <div className="row-sub mono">v1.0.0 APK · 49.4 MB · SHA-256: 34888949…</div>
+              <div className="row-sub mono">v1.0.0 APK · 49.4 MB · SHA-256: A51F3EEC…</div>
             </div>
           </a>
 
