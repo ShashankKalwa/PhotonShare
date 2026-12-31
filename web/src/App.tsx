@@ -5,6 +5,7 @@ import {
   ArrowUpFromLine,
   Clock,
   Download,
+  ExternalLink,
   FileText,
   Pause,
   QrCode,
@@ -274,6 +275,17 @@ export function App() {
               <div className="row-title">Get PhotonShare for Android</div>
               <div className="row-sub mono">v1.0.0 APK · 49.4 MB · SHA-256: 34888949…</div>
             </div>
+          </a>
+
+          <a
+            className="link-row"
+            href="https://github.com/ShashankKalwa/PhotonShare"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ textDecoration: 'none' }}
+          >
+            <ExternalLink size={16} />
+            Source code on GitHub
           </a>
         </main>
       )}
