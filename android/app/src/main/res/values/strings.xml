@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhotonShare</string>
+    <string name="mode_turbo">Turbo</string>
+    <string name="mode_optical">Optical</string>
+    <string name="notif_channel_name">PhotonShare Transfers</string>
+    <string name="notif_channel_desc">Shows active offline file transfers and foreground service status.</string>
+    <string name="camera_permission_rationale">PhotonShare needs camera access to scan Optical RaptorQ QR frames and Turbo pairing QR codes offline.</string>
+    <string name="wifi_permission_rationale">PhotonShare needs nearby Wi-Fi permissions to create a local peer-to-peer link in Turbo mode without internet.</string>
+</resources>

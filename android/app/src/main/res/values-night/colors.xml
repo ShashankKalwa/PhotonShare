@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ps_bg">#070E28</color>
+    <color name="ps_surface">#0B1640</color>
+    <color name="ps_surface_raised">#14225A</color>
+    <color name="ps_border">#2B3B78</color>
+    <color name="ps_text_primary">#FFFFFF</color>
+    <color name="ps_text_muted">#B6C2E6</color>
+    <color name="ps_primary_soft">#D9D2FF</color>
+    <color name="ps_primary_soft_ink">#0B1640</color>
+    <color name="ps_danger">#FF6B81</color>
+    <color name="ps_success">#45E0A8</color>
+</resources>

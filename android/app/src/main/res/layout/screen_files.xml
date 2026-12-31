@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvFilesTitle"
+        style="@style/PhotonShare.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="6dp"
+        tools:text="2 file(s) selected" />
+
+    <TextView
+        android:id="@+id/tvFilesSubtitle"
+        style="@style/PhotonShare.Subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        tools:text="4.2 MB total • Turbo: ~1 s • Optical: ~2m 10s (estimate)" />
+
+    <LinearLayout
+        android:id="@+id/filesContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddFiles"
+        style="@style/PhotonShare.SecondaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Add more files" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFilesContinue"
+        style="@style/PhotonShare.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Continue" />
+</LinearLayout>

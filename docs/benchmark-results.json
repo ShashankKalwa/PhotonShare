@@ -1,0 +1,291 @@
+{
+  "ranAt": "2026-12-26T08:11:51.190Z",
+  "environment": "Node v24.19.0 on win32/x64",
+  "note": "Software codec & QR matrix benchmarks only. Physical camera-to-screen throughput is untested in headless CI.",
+  "integrity": [
+    {
+      "op": "CRC-32C (1 MiB)",
+      "ms": 7.48,
+      "mbPerSec": 133.6,
+      "check": "0x148337db"
+    },
+    {
+      "op": "SHA-256 (1 MiB)",
+      "ms": 5.1,
+      "mbPerSec": 196.2
+    }
+  ],
+  "raptorq": [
+    {
+      "symbolBytes": 128,
+      "segmentBytes": 65536,
+      "totalPackets": 688,
+      "packetsNeeded": 529,
+      "encodeMs": 36.02,
+      "encodeMbPerSec": 1.78,
+      "decodeMs": 40.2,
+      "decodeMbPerSec": 1.59,
+      "exactMatch": true
+    },
+    {
+      "symbolBytes": 256,
+      "segmentBytes": 65536,
+      "totalPackets": 340,
+      "packetsNeeded": 261,
+      "encodeMs": 8.86,
+      "encodeMbPerSec": 7.22,
+      "decodeMs": 6.5,
+      "decodeMbPerSec": 9.84,
+      "exactMatch": true
+    },
+    {
+      "symbolBytes": 512,
+      "segmentBytes": 65536,
+      "totalPackets": 169,
+      "packetsNeeded": 130,
+      "encodeMs": 6.88,
+      "encodeMbPerSec": 9.3,
+      "decodeMs": 12.03,
+      "decodeMbPerSec": 5.32,
+      "exactMatch": true
+    },
+    {
+      "symbolBytes": 1024,
+      "segmentBytes": 65536,
+      "totalPackets": 85,
+      "packetsNeeded": 65,
+      "encodeMs": 3.15,
+      "encodeMbPerSec": 20.34,
+      "decodeMs": 2.51,
+      "decodeMbPerSec": 25.53,
+      "exactMatch": true
+    },
+    {
+      "symbolBytes": 1400,
+      "segmentBytes": 65536,
+      "totalPackets": 62,
+      "packetsNeeded": 47,
+      "encodeMs": 2.25,
+      "encodeMbPerSec": 28.4,
+      "decodeMs": 4.35,
+      "decodeMbPerSec": 14.73,
+      "exactMatch": true
+    }
+  ],
+  "qrMatrix": [
+    {
+      "bytes": 128,
+      "ecc": "L",
+      "ok": true,
+      "version": 6,
+      "modules": 41,
+      "encodeMs": 31.31
+    },
+    {
+      "bytes": 128,
+      "ecc": "M",
+      "ok": true,
+      "version": 8,
+      "modules": 49,
+      "encodeMs": 6.91
+    },
+    {
+      "bytes": 128,
+      "ecc": "Q",
+      "ok": true,
+      "version": 9,
+      "modules": 53,
+      "encodeMs": 4.23
+    },
+    {
+      "bytes": 128,
+      "ecc": "H",
+      "ok": true,
+      "version": 11,
+      "modules": 61,
+      "encodeMs": 4.56
+    },
+    {
+      "bytes": 256,
+      "ecc": "L",
+      "ok": true,
+      "version": 10,
+      "modules": 57,
+      "encodeMs": 5.54
+    },
+    {
+      "bytes": 256,
+      "ecc": "M",
+      "ok": true,
+      "version": 12,
+      "modules": 65,
+      "encodeMs": 4.01
+    },
+    {
+      "bytes": 256,
+      "ecc": "Q",
+      "ok": true,
+      "version": 14,
+      "modules": 73,
+      "encodeMs": 4.24
+    },
+    {
+      "bytes": 256,
+      "ecc": "H",
+      "ok": true,
+      "version": 17,
+      "modules": 85,
+      "encodeMs": 7.26
+    },
+    {
+      "bytes": 512,
+      "ecc": "L",
+      "ok": true,
+      "version": 15,
+      "modules": 77,
+      "encodeMs": 5.42
+    },
+    {
+      "bytes": 512,
+      "ecc": "M",
+      "ok": true,
+      "version": 18,
+      "modules": 89,
+      "encodeMs": 6.33
+    },
+    {
+      "bytes": 512,
+      "ecc": "Q",
+      "ok": true,
+      "version": 22,
+      "modules": 105,
+      "encodeMs": 10.6
+    },
+    {
+      "bytes": 512,
+      "ecc": "H",
+      "ok": true,
+      "version": 25,
+      "modules": 117,
+      "encodeMs": 8.83
+    },
+    {
+      "bytes": 1024,
+      "ecc": "L",
+      "ok": true,
+      "version": 23,
+      "modules": 109,
+      "encodeMs": 9.18
+    },
+    {
+      "bytes": 1024,
+      "ecc": "M",
+      "ok": true,
+      "version": 26,
+      "modules": 121,
+      "encodeMs": 11.36
+    },
+    {
+      "bytes": 1024,
+      "ecc": "Q",
+      "ok": true,
+      "version": 31,
+      "modules": 141,
+      "encodeMs": 9.31
+    },
+    {
+      "bytes": 1024,
+      "ecc": "H",
+      "ok": true,
+      "version": 36,
+      "modules": 161,
+      "encodeMs": 15.4
+    },
+    {
+      "bytes": 1400,
+      "ecc": "L",
+      "ok": true,
+      "version": 27,
+      "modules": 125,
+      "encodeMs": 14.16
+    },
+    {
+      "bytes": 1400,
+      "ecc": "M",
+      "ok": true,
+      "version": 31,
+      "modules": 141,
+      "encodeMs": 12.06
+    },
+    {
+      "bytes": 1400,
+      "ecc": "Q",
+      "ok": true,
+      "version": 37,
+      "modules": 165,
+      "encodeMs": 14.64
+    },
+    {
+      "bytes": 1400,
+      "ecc": "H",
+      "ok": false,
+      "reason": "Exceeds QR v40 capacity"
+    },
+    {
+      "bytes": 1800,
+      "ecc": "L",
+      "ok": true,
+      "version": 31,
+      "modules": 141,
+      "encodeMs": 13.65
+    },
+    {
+      "bytes": 1800,
+      "ecc": "M",
+      "ok": true,
+      "version": 35,
+      "modules": 157,
+      "encodeMs": 20.14
+    },
+    {
+      "bytes": 1800,
+      "ecc": "Q",
+      "ok": false,
+      "reason": "Exceeds QR v40 capacity"
+    },
+    {
+      "bytes": 1800,
+      "ecc": "H",
+      "ok": false,
+      "reason": "Exceeds QR v40 capacity"
+    },
+    {
+      "bytes": 2048,
+      "ecc": "L",
+      "ok": true,
+      "version": 33,
+      "modules": 149,
+      "encodeMs": 17.87
+    },
+    {
+      "bytes": 2048,
+      "ecc": "M",
+      "ok": true,
+      "version": 38,
+      "modules": 169,
+      "encodeMs": 20.46
+    },
+    {
+      "bytes": 2048,
+      "ecc": "Q",
+      "ok": false,
+      "reason": "Exceeds QR v40 capacity"
+    },
+    {
+      "bytes": 2048,
+      "ecc": "H",
+      "ok": false,
+      "reason": "Exceeds QR v40 capacity"
+    }
+  ]
+}

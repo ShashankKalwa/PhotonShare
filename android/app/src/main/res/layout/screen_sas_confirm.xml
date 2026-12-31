@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/PhotonShare.Title.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="6dp"
+        android:text="Do the codes match?" />
+
+    <TextView
+        style="@style/PhotonShare.Subtitle.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Check the code on the other device. Pairing secrets are now hidden." />
+
+    <TextView
+        android:id="@+id/tvSasDigits"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:paddingVertical="30dp"
+        android:textColor="@color/ps_amber"
+        android:textSize="44sp"
+        android:textStyle="bold"
+        tools:text="482 917" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCodesMatch"
+        style="@style/PhotonShare.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Codes match" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCodesDiffer"
+        style="@style/PhotonShare.TextButton.Danger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="They differ, cancel" />
+</LinearLayout>

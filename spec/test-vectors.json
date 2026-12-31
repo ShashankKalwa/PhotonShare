@@ -1,0 +1,240 @@
+{
+  "protocolVersion": 1,
+  "generatedBy": "spec/generate-vectors.mjs",
+  "raptorq": {
+    "dataHex": "030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bcc3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d74",
+    "dataLength": 200,
+    "maxTransportPayloadBytes": 68,
+    "symbolSize": 64,
+    "repairPercent": 75,
+    "packetsHex": [
+      "00000000030a11181f262d343b424950575e656c737a81888f969da4abb2b9c0c7ced5dce3eaf1f8ff060d141b222930373e454c535a61686f767d848b9299a0a7aeb5bc",
+      "00000001c3cad1d8dfe6edf4fb020910171e252c333a41484f565d646b727980878e959ca3aab1b8bfc6cdd4dbe2e9f0f7fe050c131a21282f363d444b525960676e757c",
+      "00000002838a91989fa6adb4bbc2c9d0d7dee5ecf3fa01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c",
+      "00000003434a51585f666d740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "000000042ce4a169da16a49be0ae29201d5a0f481c5b9fd8e5ec6bfee4ed6a24195e97d0185f96d1ece86f667ce96e675a1d93d480c792d5e8e166627871f6635e19d097",
+      "00000005e90e3add804d949e9bbf1004be6d9645d50628fb4155fa7d2a3e91b50fdcb46764b7df0cb6e44b5f088f20348e5d05d646956ebd0713bceeb9ad02853fec8457",
+      "00000006ce126bb708cfbf6a1508f04c52703715daf8bb99873bc35e0fb34b56486a0c2ec0e284a6b821d96534a951edf3d11634fbd99ebca21ee67f2e926af7e9cbad8f"
+    ]
+  },
+  "crc32c": [
+    {
+      "inputHex": "",
+      "expectedHex": "00000000",
+      "expectedUint32": 0
+    },
+    {
+      "inputHex": "313233343536373839",
+      "expectedHex": "e3069283",
+      "expectedUint32": 3808858755
+    },
+    {
+      "inputHex": "50686f746f6e5368617265",
+      "expectedHex": "b477192a",
+      "expectedUint32": 3027704106
+    }
+  ],
+  "sha256": [
+    {
+      "inputHex": "",
+      "expectedHex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "inputHex": "50686f746f6e5368617265",
+      "expectedHex": "d3871c39ef555723e7e62b048e235a9a5718ae33ee2349482560b2cb22e51338"
+    }
+  ],
+  "opticalPackets": {
+    "validData": {
+      "rawHex": "505348310104000000112233445566778899aabbccddeeff000000020000001100001000040000000000001d50686f746f6e53686172652d526170746f72512d566563746f722d3031fc3fe59c",
+      "transferIdHex": "00112233445566778899aabbccddeeff",
+      "version": 1,
+      "type": 4,
+      "flags": 0,
+      "segmentIndex": 2,
+      "symbolId": 17,
+      "segmentLength": 4096,
+      "symbolSize": 1024,
+      "payloadHex": "50686f746f6e53686172652d526170746f72512d566563746f722d3031"
+    },
+    "invalidCrcHex": "505348310104000000112233445566778899aabbccddeeff000000020000001100001000040000000000001d50686f746f6e53686172652d526170746f72512d566563746f722d3031fc3fe59d",
+    "invalidMagicHex": "585348310104000000112233445566778899aabbccddeeff000000020000001100001000040000000000001d50686f746f6e53686172652d526170746f72512d566563746f722d3031fc3fe59c",
+    "invalidVersionHex": "505348310204000000112233445566778899aabbccddeeff000000020000001100001000040000000000001d50686f746f6e53686172652d526170746f72512d566563746f722d303102489f9f"
+  },
+  "turboFrames": {
+    "validData": {
+      "rawHex": "505446310104000100112233445566778899aabbccddeeff000000010001000000000017547572626f53747265616d5061796c6f61644279746573",
+      "transferIdHex": "00112233445566778899aabbccddeeff",
+      "version": 1,
+      "type": 4,
+      "flags": 1,
+      "offsetDecimal": "4295032832",
+      "payloadHex": "547572626f53747265616d5061796c6f61644279746573"
+    }
+  },
+  "crypto": {
+    "turbo": {
+      "transferIdHex": "00112233445566778899aabbccddeeff",
+      "ecdhSecretHex": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "qrSecretHex": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+      "saltHex": "af5eae59ac6c18a2ce66a71bae8d73fda4abc728868dbd1a2b5fe8c1aefbc03f",
+      "sessionKeyHex": "b9fb340ace8b221b6341f0a0f82b5ba7af525490b928986b5a31199c50d4b896",
+      "sasCode": "701502",
+      "nonceHex": "533252310000000000000001",
+      "aadHex": "505446310104000100112233445566778899aabbccddeeff00000000000000000000000000000001",
+      "plaintextHex": "50686f746f6e5368617265206f66666c696e6520656e63727970746564206672616d65207061796c6f616421",
+      "ciphertextAndTagHex": "32a37306cc8cecc693a1b1213358f5b688009296f96e9dfcd168ab8b565ac4bfc2a81e1e0c2fdb36c31bbaa06da981f4a138c135bd1dce73201bd902"
+    },
+    "opticalHkdf": {
+      "transferIdHex": "00112233445566778899aabbccddeeff",
+      "kdfOutHex": "11223344556677889900aabbccddeeff11223344556677889900aabbccddeeff",
+      "saltHex": "fedcba98765432100123456789abcdef",
+      "segmentKeyHex": "73f2d1c75b9b7e1fca625ed7e94b928008297cfea0ef1c3ee90630848289e657",
+      "manifestKeyHex": "157805acc2fb900d0239b069a16f20fae49f7922b51ec6c021fd41b23abd5e4c"
+    }
+  },
+  "filenames": [
+    {
+      "input": "../../etc/passwd",
+      "index": 0,
+      "safeName": "____etc_passwd"
+    },
+    {
+      "input": "CON.txt",
+      "index": 1,
+      "safeName": "_CON.txt"
+    },
+    {
+      "input": "hello‮gpj.exe",
+      "index": 2,
+      "safeName": "hellogpj.exe"
+    },
+    {
+      "input": "  ..secret:file*name?.pdf..  ",
+      "index": 3,
+      "safeName": "_secret_file_name_.pdf_"
+    },
+    {
+      "input": "café.txt",
+      "index": 4,
+      "safeName": "café.txt"
+    },
+    {
+      "input": "...",
+      "index": 5,
+      "safeName": "_"
+    }
+  ],
+  "stateTransitions": [
+    {
+      "from": "IDLE",
+      "to": "PAIRING",
+      "allowed": true
+    },
+    {
+      "from": "IDLE",
+      "to": "AWAITING_APPROVAL",
+      "allowed": true
+    },
+    {
+      "from": "IDLE",
+      "to": "TRANSFERRING",
+      "allowed": true
+    },
+    {
+      "from": "IDLE",
+      "to": "COMPLETED",
+      "allowed": false
+    },
+    {
+      "from": "IDLE",
+      "to": "VERIFYING",
+      "allowed": false
+    },
+    {
+      "from": "PAIRING",
+      "to": "AWAITING_APPROVAL",
+      "allowed": true
+    },
+    {
+      "from": "PAIRING",
+      "to": "TRANSFERRING",
+      "allowed": false
+    },
+    {
+      "from": "AWAITING_APPROVAL",
+      "to": "TRANSFERRING",
+      "allowed": true
+    },
+    {
+      "from": "AWAITING_APPROVAL",
+      "to": "COMPLETED",
+      "allowed": false
+    },
+    {
+      "from": "TRANSFERRING",
+      "to": "PAUSED",
+      "allowed": true
+    },
+    {
+      "from": "TRANSFERRING",
+      "to": "VERIFYING",
+      "allowed": true
+    },
+    {
+      "from": "TRANSFERRING",
+      "to": "COMPLETED",
+      "allowed": false
+    },
+    {
+      "from": "PAUSED",
+      "to": "TRANSFERRING",
+      "allowed": true
+    },
+    {
+      "from": "PAUSED",
+      "to": "CANCELLED",
+      "allowed": true
+    },
+    {
+      "from": "VERIFYING",
+      "to": "COMPLETED",
+      "allowed": true
+    },
+    {
+      "from": "VERIFYING",
+      "to": "FAILED",
+      "allowed": true
+    },
+    {
+      "from": "COMPLETED",
+      "to": "IDLE",
+      "allowed": true
+    },
+    {
+      "from": "COMPLETED",
+      "to": "TRANSFERRING",
+      "allowed": false
+    },
+    {
+      "from": "CANCELLED",
+      "to": "IDLE",
+      "allowed": true
+    },
+    {
+      "from": "CANCELLED",
+      "to": "TRANSFERRING",
+      "allowed": false
+    },
+    {
+      "from": "FAILED",
+      "to": "TRANSFERRING",
+      "allowed": true
+    },
+    {
+      "from": "FAILED",
+      "to": "COMPLETED",
+      "allowed": false
+    }
+  ]
+}

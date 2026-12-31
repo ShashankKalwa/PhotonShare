@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="24dp">
+
+    <TextView
+        android:id="@+id/tvOutcomeTitle"
+        style="@style/PhotonShare.Title.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        tools:text="Files verified" />
+
+    <TextView
+        android:id="@+id/tvOutcomeBody"
+        style="@style/PhotonShare.Subtitle.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        tools:text="Saved to Downloads/PhotonShare. Never auto-opened." />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnOutcomePrimary"
+        style="@style/PhotonShare.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Back to home" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnOutcomeSecondary"
+        style="@style/PhotonShare.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:visibility="gone"
+        tools:text="Cancel" />
+</LinearLayout>

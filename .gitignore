@@ -1,0 +1,51 @@
+# Dependencies & build outputs
+node_modules/
+web/dist/
+web/coverage/
+android/build/
+android/app/build/
+android/.gradle/
+android/.cxx/
+android/.kotlin/
+android/captures/
+.gradle/
+.kotlin/
+release-dependencies.txt
+*.tsbuildinfo
+*.apk
+*.aab
+*.idsig
+*.tmp
+*.bak
+
+# Crash dumps & logs
+hs_err_*.log
+replay_pid*.log
+*.log
+
+# Local secrets & signing keys (never commit!)
+*.jks
+*.keystore
+keys/
+keystore.png
+*keystore*.png
+*keystore*.jpg
+*.p12
+*.pfx
+*.pk8
+*.x509.pem
+android/keystore.properties
+android/local.properties
+web/.certs/
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+android/.idea/
+.vscode/
+.DS_Store
+Thumbs.db

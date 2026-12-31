@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/optSendHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/PhotonShare.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="4dp"
+            android:text="Show this to the receiver" />
+
+        <TextView
+            android:id="@+id/tvOptSendSub"
+            style="@style/PhotonShare.Subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            tools:text="Tap below when they see Verified. Encrypted with RFC 6330 RaptorQ (1 QR)." />
+    </LinearLayout>
+
+    <!-- Hosts 1, 2, or 4 QR code grid stage inflated from item_qr_stage / item_qr_grid_* -->
+    <FrameLayout
+        android:id="@+id/qrGridHost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvOptSendStatus"
+        style="@style/PhotonShare.Subtitle.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="monospace"
+        android:text="Preparing encrypted RaptorQ frames…" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFullscreenQr"
+        style="@style/PhotonShare.SecondaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fullscreen QR" />
+
+    <LinearLayout
+        android:id="@+id/optSendControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReceiverVerified"
+            style="@style/PhotonShare.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Receiver shows Verified" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnScanCompletion"
+            style="@style/PhotonShare.SecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Scan completion code" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSkipSegments"
+            style="@style/PhotonShare.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Skip completed segments"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOptPause"
+            style="@style/PhotonShare.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pause" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOptStop"
+            style="@style/PhotonShare.TextButton.Danger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop without confirmation" />
+    </LinearLayout>
+</LinearLayout>

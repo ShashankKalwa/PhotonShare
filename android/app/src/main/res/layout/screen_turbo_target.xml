@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvTurboTargetTitle"
+        style="@style/PhotonShare.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="6dp"
+        android:text="Who are you sharing with?" />
+
+    <TextView
+        style="@style/PhotonShare.Subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Browser Link is default for PCs. Radar is unchanged for Android-to-Android." />
+
+    <LinearLayout
+        android:id="@+id/cardPeerWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/bg_hero_primary"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingVertical="26dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PC / Browser (Browser Link)"
+            android:textColor="@color/ps_primary_soft_ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alpha="0.88"
+            android:paddingTop="6dp"
+            android:text="Default · Same Wi-Fi/Ethernet or phone hotspot. Pick files, send &amp; receive after opening the link."
+            android:textColor="@color/ps_primary_soft_ink"
+            android:textSize="13.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/cardPeerAndroid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_hero_secondary"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingVertical="26dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Android phone (Radar)"
+            android:textColor="@color/ps_text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="6dp"
+            android:text="Phone-to-phone · 5 GHz Wi-Fi Direct + adaptive pipelined TCP. No QR needed."
+            android:textColor="@color/ps_text_muted"
+            android:textSize="13.5sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvBrowserLinkTitle"
+        style="@style/PhotonShare.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        android:text="Browser Link ready" />
+
+    <TextView
+        style="@style/PhotonShare.Subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="Same Wi-Fi/Ethernet router or connect your PC to this phone's hotspot. Send and receive both ways once approved." />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_info_row"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="14dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open this address in any PC or device browser"
+            android:textColor="@color/ps_text_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvBrowserLinkUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingTop="4dp"
+            android:textColor="@color/ps_text_primary"
+            android:textIsSelectable="true"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="http://192.168.1.24:8080/k7x9p2" />
+
+        <TextView
+            android:id="@+id/tvBrowserLinkAltUrls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:paddingTop="6dp"
+            android:textColor="@color/ps_cyan"
+            android:textIsSelectable="true"
+            android:textSize="12.5sp"
+            android:visibility="gone"
+            tools:text="Also try: http://192.168.43.1:8080/k7x9p2"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/browserLinkPendingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:orientation="vertical"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvBrowserLinkApproved"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_info_row"
+        android:fontFamily="monospace"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/ps_success"
+        android:textSize="12.5sp"
+        android:visibility="gone"
+        tools:text="Allowed: 192.168.1.45"
+        tools:visibility="visible" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBrowserLinkPickFiles"
+        style="@style/PhotonShare.PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send files (pick from phone)" />
+
+    <LinearLayout
+        android:id="@+id/browserLinkSharedContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/browserLinkIncomingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvBrowserLinkStatus"
+        style="@style/PhotonShare.Subtitle.Center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="monospace"
+        tools:text="Waiting for PC browser…" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_qr_stage"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivBrowserLinkQr"
+            android:layout_width="190dp"
+            android:layout_height="190dp"
+            android:contentDescription="QR code for local Browser Link URL"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_info_row"
+        android:orientation="vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security note: trusted Wi-Fi / hotspot only"
+            android:textColor="@color/ps_text_primary"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="2dp"
+            android:text="Plain LAN HTTP uses a one-time URL token + per-device approval (not app-layer AES-256-GCM). If Wi-Fi blocks local access, use your phone's hotspot."
+            android:textColor="@color/ps_text_muted"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBrowserLinkCopy"
+        style="@style/PhotonShare.SecondaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Copy link" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBrowserLinkWebRtc"
+        style="@style/PhotonShare.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Need app-layer encryption? Use WebRTC (QR)" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBrowserLinkStop"
+        style="@style/PhotonShare.TextButton.Danger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stop &amp; close Browser Link" />
+</LinearLayout>

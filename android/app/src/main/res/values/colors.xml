@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ps_indigo">#4F35D2</color>
+    <color name="ps_navy">#0B1640</color>
+    <color name="ps_cyan">#22D3EE</color>
+    <color name="ps_amber">#FFD166</color>
+    <color name="ps_white">#FFFFFF</color>
+
+    <color name="ps_bg">#F4F6FC</color>
+    <color name="ps_surface">#FFFFFF</color>
+    <color name="ps_surface_raised">#ECEFF9</color>
+    <color name="ps_border">#D5DAE8</color>
+    <color name="ps_text_primary">#0B1640</color>
+    <color name="ps_text_muted">#495477</color>
+    <color name="ps_primary_soft">#4F35D2</color>
+    <color name="ps_primary_soft_ink">#FFFFFF</color>
+    <color name="ps_danger">#C81E3E</color>
+    <color name="ps_success">#0F7A5A</color>
+</resources>

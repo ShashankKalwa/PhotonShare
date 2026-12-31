@@ -1,0 +1,72 @@
+name: PhotonShare CI & Compliance Gate
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  web-and-compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Verify legal docs stay synced across Android & Web
+        run: |
+          for f in legal/*.md THIRD_PARTY_NOTICES.md; do
+            base=$(basename "$f")
+            cmp -s "$f" "android/app/src/main/assets/legal/$base" || { echo "Out of sync: android/assets/legal/$base"; exit 1; }
+            cmp -s "$f" "web/public/legal/$base" || { echo "Out of sync: web/public/legal/$base"; exit 1; }
+          done
+          echo "All legal docs synced."
+
+      - name: Block accidental analytics, ads, or STUN/TURN URLs
+        run: |
+          if grep -rnE "firebase|crashlytics|admob|googleads|mixpanel|amplitude|sentry\.io|stun:|turn:" android/app/src/main web/src; then
+            echo "Disallowed tracking/STUN/TURN reference detected!"
+            exit 1
+          fi
+          echo "Static privacy gate passed."
+
+      - name: Install web deps & audit vulnerabilities
+        working-directory: web
+        run: |
+          npm ci
+          npm audit --omit=dev --audit-level=high
+
+      - name: Web unit tests & production PWA build
+        working-directory: web
+        run: |
+          npm test
+          npm run build
+
+  android-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Android unit tests & debug build
+        working-directory: android
+        run: gradle testDebugUnitTest assembleDebug --no-daemon
+
+      - name: Capture transitive release dependency report (for licence review)
+        working-directory: android
+        run: gradle :app:dependencies --configuration releaseRuntimeClasspath --no-daemon > ../release-dependencies.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-dependencies
+          path: release-dependencies.txt
